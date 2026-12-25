@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dan Khan | Future Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#081226;--panel:#0f1f3d;--line:#29406b;--text:#e8eefc;--dim:#a9b8d6;--accent:#ff8a4c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.65 Barlow,system-ui,sans-serif}
+header,main,footer{max-width:58rem;margin:auto;padding:0 1.25rem}
+a{color:var(--accent)}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1.1;margin:0 0 .8rem}
+h1{font-size:clamp(2.6rem,8vw,4.8rem)}
+h2{font-size:2.1rem}
+h3{font-size:1.5rem}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:1.2rem 0;border-bottom:1px solid var(--line)}
+nav strong{margin-right:auto}
+nav a{color:var(--text);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{padding:5rem 0 4rem}
+.hero p{max-width:36rem;color:var(--dim)}
+.button{display:inline-block;background:var(--accent);color:var(--bg);padding:.7rem 1.2rem;border-radius:4px;text-decoration:none;font-weight:500}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+iframe{width:100%;height:70vh;border:1px solid var(--line);background:var(--panel);margin-top:1rem}
+.topics{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.topics article{background:var(--panel);padding:1.5rem;border-radius:6px}
+.flow{color:var(--accent);font-weight:500}
+footer{padding-top:2rem;padding-bottom:2rem;color:var(--dim)}
+
+nav a[aria-current]{color:var(--accent);border-bottom:2px solid var(--accent)}
+.hero h2{color:var(--accent)}
+.button{margin:0 .75rem .75rem 0}
+.alt{background:none;color:var(--accent);border:1px solid var(--accent)}
+section:first-child{border:0}
+nav{align-items:center;gap:.6rem}
+nav a,nav a[aria-current]{border:1px solid var(--line);border-radius:4px;padding:.35rem .9rem}
+nav a:hover{border-color:var(--accent);text-decoration:none}
+nav a[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.home{display:flex;flex-wrap:wrap;gap:2rem;align-items:center}
+.home>div{flex:1 1 22rem}
+.rocket{flex:1 1 15rem;max-width:21rem;margin:auto}
+.flame{animation:flame .5s ease-in-out infinite alternate;transform-origin:100px 205px}
+@keyframes flame{to{transform:scaleY(.75)}}
+@media (prefers-reduced-motion:reduce){.flame{animation:none}}
+/* wide screens */
+header,main,footer{max-width:none;padding-left:5vw;padding-right:5vw}
+.hero p{max-width:44rem}
+@media (min-width:64rem){html{font-size:clamp(16px,1.2vw,24px)}.rocket{max-width:32rem}}
+/* phone menu */
+@media (max-width:40rem){nav{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}nav strong{grid-column:1/-1}nav a{text-align:center}}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Main">
+    <strong>Dan Khan</strong>
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About me</a>
+    <a href="work.html">My work</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <div class="hero home">
+  <div>
+    <h1>Dan Khan</h1>
+    <h2>Future Engineer | Aerospace &amp; Mechanical Engineering</h2>
+    <p>Welcome to my engineering portfolio.</p>
+    <p>I'm Dan Khan, a future engineer with a strong interest in aerospace, mechanical engineering and the technologies shaping the future of space exploration.</p>
+    <p>This website showcases my engineering projects, independent research and academic interests. I enjoy exploring complex engineering challenges, developing practical solutions and learning how scientific principles can be applied to real-world problems.</p>
+  </div>
+<svg class="rocket" viewBox="0 0 200 260" role="img" aria-label="Rocket">
+<g fill="none" stroke="#29406b"><circle cx="100" cy="125" r="78"/><circle cx="100" cy="125" r="94" stroke-width="10" stroke-dasharray="1 11"/></g>
+<g fill="#fff"><circle cx="20" cy="30" r="1.5"/><circle cx="180" cy="50" r="1"/><circle cx="30" cy="220" r="1"/><circle cx="170" cy="215" r="1.5"/></g>
+<g transform="rotate(30 100 130)">
+<g class="flame"><path d="M84 200Q100 262 116 200Z" fill="#ff8a4c"/><path d="M92 200Q100 236 108 200Z" fill="#ffd08a"/></g>
+<path d="M75 150L48 200L78 188ZM125 150L152 200L122 188Z" fill="#ff8a4c"/>
+<path d="M100 30C138 70 134 140 122 192H78C66 140 62 70 100 30Z" fill="#e8eefc"/>
+<path d="M100 30Q117 48 124 70H76Q83 48 100 30Z" fill="#ff8a4c"/>
+<circle cx="100" cy="105" r="17" fill="#7cc4ff" stroke="#29406b" stroke-width="6"/>
+<rect x="84" y="192" width="32" height="10" fill="#8294b8"/>
+</g>
+</svg>
+  </div>
+</main>
+</body>
+</html>
